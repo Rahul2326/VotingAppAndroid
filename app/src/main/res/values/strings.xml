@@ -1,0 +1,28 @@
+<resources>
+    <string name="app_name">vote</string>
+    <string name="get_started">Get Started</string>
+    <string name="voting_text">Voting is your right!</string>
+    <string name="it_is_important_for_you_to_take_part_in_elections_together_we_can_create_the_change_we_want">It is important for you to take part in elections, Together we can create the change we want.</string>
+    <string name="vote">VOTE</string>
+    <string name="login">Login</string>
+    <string name="password">Password</string>
+    <string name="student_id">Student ID</string>
+    <string name="mascot">Mascot</string>
+    <string name="forgot_password">Forgot Password?</string>
+    <string name="don_t_have_an_account">Don\'t have an account? </string>
+    <string name="sign_up">Sign Up</string>
+    <string name="panjab_university">PANJAB UNIVERSITY</string>
+    <string name="campus_icon">Campus Icon</string>
+    <string name="campus_elections">Campus Elections</string>
+    <string name="view">View</string>
+    <string name="department_icon">Department Icon</string>
+    <string name="department_elections">Department Elections</string>
+    <string name="parties_and_candidates">Parties And Candidates</string>
+    <string name="ballot_icon">Ballot Icon</string>
+    <string name="my_ballot">My Ballot</string>
+    <string name="access_your_personalized_ballot_and_track_your_votes">Access your personalized ballot and track your votes</string>
+    <string name="go">Go</string>
+    <string name="welcome_user">Welcome, User!</string>
+    <string name="confirm_ballot_button">Confirm Votes</string>
+    <string name="my_ballot_title">My Ballot\n</string>
+</resources>

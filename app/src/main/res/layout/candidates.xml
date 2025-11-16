@@ -1,0 +1,68 @@
+<!-- This is the layout for a single item in the RecyclerView list. -->
+<!-- It uses a CardView to create the rounded, elevated cards. -->
+<androidx.cardview.widget.CardView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_margin="8dp"
+    app:cardBackgroundColor="@color/white"
+    app:cardCornerRadius="16dp"
+    app:cardElevation="4dp"
+    app:contentPadding="16dp">
+
+    <!-- A ConstraintLayout is used inside the CardView to position the views. -->
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <!-- This ImageView will display the university logo or candidate's photo. -->
+        <ImageView
+            android:id="@+id/candidate_image_view"
+            android:layout_width="48dp"
+            android:layout_height="48dp"
+            android:scaleType="centerCrop"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+             />
+
+        <!-- This TextView displays the candidate's name. -->
+        <TextView
+            android:id="@+id/candidate_name_text_view"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="16dp"
+            android:text="Aarav Patel"
+            android:textColor="@android:color/black"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            app:layout_constraintEnd_toStartOf="@id/candidate_selection_radio_button"
+            app:layout_constraintStart_toEndOf="@id/candidate_image_view"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <!-- This TextView displays the university name or affiliation. -->
+        <TextView
+            android:id="@+id/university_name_text_view"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="16dp"
+            android:layout_marginTop="4dp"
+            android:text="Bharatiya Janata Party"
+            android:textColor="@android:color/darker_gray"
+            android:textSize="14sp"
+            app:layout_constraintEnd_toStartOf="@id/candidate_selection_radio_button"
+            app:layout_constraintStart_toEndOf="@id/candidate_image_view"
+            app:layout_constraintTop_toBottomOf="@id/candidate_name_text_view" />
+
+        <!-- This RadioButton is for selecting the candidate. -->
+        <RadioButton
+            android:id="@+id/candidate_selection_radio_button"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+</androidx.cardview.widget.CardView>
